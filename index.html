@@ -151,7 +151,7 @@
 </section>
 
 <!-- ====================================================  SPEAKERS  ==== -->
-<!-- Line-up, titles, biographies and photos as of 12 November 2026. Titles marked
+<!-- Line-up, titles, biographies and photos as of 3 December 2026. Titles marked
      "tentative" are updated here as speakers confirm them. Order within each group
      follows the programme. Photos live in assets/speakers/<id>.jpg (320x320). -->
 <section class="section" id="speakers">
@@ -162,7 +162,7 @@
       Eleven invited talks bring the two communities into the same room, with speakers from
       computer vision and computational imaging alongside image-sensor and device
       researchers from academia and industry. Each invited talk is 25 minutes including
-      Q&amp;A. Talk titles marked <em>tentative</em> will be updated as they are confirmed.
+      Q&amp;A.
       Select <em>Abstract</em> or <em>Biography</em> on each card to read the talk abstract and the speaker&rsquo;s short bio; abstracts are posted as they are received.
     </p>
 
@@ -213,10 +213,12 @@
             <div class="speaker__info">
               <p class="speaker__name">Kaushik Mitra</p>
               <p class="speaker__affil">Indian Institute of Technology Madras, India</p>
-              <p class="speaker__topic">Computational Imaging with Single-Photon Cameras <span class="tentative">(tentative)</span></p>
+              <p class="speaker__topic">PhotonSplat: Seeing 3D in the Dark with Single-Photon Cameras</p>
               <p class="speaker__note">Remote presentation</p>
             </div>
           </div>
+          <details class="speaker__bio speaker__abstract"><summary>Abstract</summary><p>3D reconstruction has evolved from classical Structure-from-Motion to Neural Radiance Fields and 3D Gaussian Splatting, enabling real-time, free-viewpoint rendering. However, these methods rely on sharp, well-exposed images and struggle under extreme low-light conditions. Single-Photon Avalanche Diodes (SPADs) detect individual photons, enabling imaging in extreme low light at frame rates up to 100,000 fps. Despite this potential, 3D reconstruction from SPAD images remains challenging due to their binary nature and high photon noise. We present PhotonSplat, a novel framework that operates directly on binary SPAD images by incorporating the photon detection process into the Gaussian splatting framework to predict per-pixel photon probabilities and enable explicit scene reconstruction. To suppress photon noise, we introduce a 3D spatial smoothing filter that produces view-consistent, denoised images. Further, PhotonSplat++ eliminates the need for externally estimated camera poses by jointly recovering a continuous camera trajectory and the scene.</p></details>
+          <details class="speaker__bio"><summary>Biography</summary><p>Kaushik Mitra is an Associate Professor in the Department of Electrical Engineering at IIT Madras, where he leads the Computational Imaging Lab. He received his PhD in Electrical and Computer Engineering from the University of Maryland, College Park, and was a postdoctoral research associate at Rice University. His research focuses on the co-design of imaging optics and algorithms, with contributions spanning lensless imaging, light-field video, extreme low-light imaging, and 3D reconstruction. His recent work includes PRISM3D and PhotonSplat. He received the Qualcomm Faculty Award (2024) and best paper awards at the CVPR 2026 Workshop on 3D Geometry Generation, the WACV 2025 Workshop on Gaze meets CV, and CVIP 2024 (IAPR). Students he has mentored won the Qualcomm Innovation Fellowship four times.</p></details>
         </article>
 
       </div>
@@ -311,7 +313,7 @@
 </section>
 
 <!-- =====================================================  PROGRAM  ==== -->
-<!-- Timetable as of 12 November 2026 (programme v5, titles updated). -->
+<!-- Timetable as of 3 December 2026 (programme v5; all titles final). -->
 <section class="section section--alt" id="program">
   <div class="wrap">
     <p class="section__eyebrow">14 December 2026 · Room 1007</p>
@@ -319,8 +321,7 @@
     <p class="prose">
       A full-day, in-person program of eleven invited talks and a poster session, from
       <strong>9:00</strong> to <strong>17:15</strong>. Posters are on display throughout the
-      day, with a dedicated 90-minute poster session in the afternoon. Minor changes may
-      still be made; the final program will be confirmed in November 2026.
+      day, with a dedicated 90-minute poster session in the afternoon.
     </p>
 
     <div class="table-scroll">
@@ -345,7 +346,7 @@
           <tr class="talk"><td class="time">13:55 &ndash; 14:20</td><td><span class="talk__title">Securing Vision at the Sensor: PUFs and Adversarial Example Defense</span><span class="talk__speaker">Shunsuke Okura (Ritsumeikan University, Japan)</span></td></tr>
           <tr class="is-poster"><td class="time">14:20 &ndash; 15:50</td><td>Poster session (with coffee break) &middot; <a href="#posters">poster list</a></td></tr>
           <tr class="is-session"><td class="time">15:50 &ndash; 17:05</td><td>Session 4</td></tr>
-          <tr class="talk"><td class="time">15:50 &ndash; 16:15</td><td><span class="talk__title">Computational Imaging with Single-Photon Cameras <span class="tentative">(tentative)</span></span><span class="talk__speaker">Kaushik Mitra (Indian Institute of Technology Madras, India) &middot; remote presentation</span></td></tr>
+          <tr class="talk"><td class="time">15:50 &ndash; 16:15</td><td><span class="talk__title">PhotonSplat: Seeing 3D in the Dark with Single-Photon Cameras</span><span class="talk__speaker">Kaushik Mitra (Indian Institute of Technology Madras, India) &middot; remote presentation</span></td></tr>
           <tr class="talk"><td class="time">16:15 &ndash; 16:40</td><td><span class="talk__title">SPAD-Based iToF Flash LiDAR Sensors</span><span class="talk__speaker">Youngcheol Chae (Yonsei University, Korea)</span></td></tr>
           <tr class="talk"><td class="time">16:40 &ndash; 17:05</td><td><span class="talk__title">A 1.494-µm-Pixel CMOS Image Sensor with Cluster-Level ADC and Motion Compensation for Global-Shutter-Equivalent Imaging in Mobile Applications</span><span class="talk__speaker">Sanggwon Lee (Samsung Electronics, Korea)</span></td></tr>
           <tr><td class="time">17:05 &ndash; 17:15</td><td>Closing remarks</td></tr>
