@@ -408,3 +408,23 @@ h1, h2, h3 { text-wrap: balance; }
 /* --------------------------------------------------------- sponsor -- */
 .sponsor-logo { display: inline-block; margin-top: 20px; }
 .sponsor-logo img { width: 100%; max-width: 440px; height: auto; }
+
+/* ------------------------------------------------- poster area map -- */
+.poster-loc {
+  display: block; margin-top: 4px; font-size: .74rem; font-weight: 700;
+  color: #c62828; letter-spacing: .02em;
+}
+.poster-area {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 28px; align-items: start; margin-top: 24px;
+}
+@media (max-width: 799px) { .poster-area { grid-template-columns: 1fr; } }
+.poster-area h4 { font-size: 1rem; color: var(--brand-deep); margin: 0 0 .5em; }
+.poster-rules { padding-left: 1.2em; margin: 0 0 1em; }
+.poster-rules li { margin-bottom: 4px; }
+.poster-map {
+  margin: 0; background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 12px;
+}
+.poster-map svg { width: 100%; height: auto; display: block; }
+.poster-map figcaption { font-size: .8rem; color: var(--ink-mute); margin-top: 8px; }
